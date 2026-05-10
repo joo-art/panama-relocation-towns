@@ -1,0 +1,186 @@
+name: Coronado
+slug: coronado
+region: Panamá Oeste
+district: Chame
+elevation_m:
+  value: 20
+  estimate: true
+  source: simplemaps / public geo datasets; verify locally
+coordinates:
+  lat: 8.53
+  lng: -79.89
+  estimate: true
+  source: simplemaps / public geo datasets; verify locally
+distance_to:
+  panama_city_km:
+    value: 85
+    estimate: true
+  david_km:
+    value: 400
+    estimate: true
+  nearest_airport_km:
+    value: 10
+    estimate: true
+  nearest_hospital_km:
+    value: 10
+    estimate: true
+population:
+  value: 10000
+  year: 2023
+  estimate: true
+  source: INEC 2023 / district or corregimiento where available; verify exact town boundary
+expat_population_estimate:
+  value: large
+  estimate: true
+  source: expat community visibility; not official
+primary_languages:
+- Spanish
+english_prevalence: high
+climate:
+  climate_type:
+    value: Aw
+    estimate: true
+    source: Climate-Data.org / Köppen-Geiger; verify
+  temp_range_celsius:
+    min: null
+    max: null
+    annual_avg: 27.0
+    estimate: true
+  humidity_avg_percent:
+    value: null
+    estimate: null
+  rainy_season_months:
+  - May
+  - Jun
+  - Jul
+  - Aug
+  - Sep
+  - Oct
+  - Nov
+  dry_season_months:
+  - Dec
+  - Jan
+  - Feb
+  - Mar
+  - Apr
+  annual_rainfall_mm:
+    value: 1500
+    estimate: true
+  notable: []
+infrastructure:
+  electricity_reliability:
+    rating_1_5: null
+    comment: Needs local confirmation; outages vary by neighborhood.
+  water_quality:
+    value: null
+    comment: 'Need local confirmation: potable vs filter/bottled.'
+  internet:
+    fiber_available: null
+    avg_speed_mbps: null
+    providers: []
+    comment: Check Cable & Wireless, Tigo, local fiber/WISP availability by address.
+  cellular_coverage: null
+  banking:
+    atms: null
+    banks_present: []
+  groceries:
+    supermarkets: []
+    farmers_market: null
+    organic: null
+  healthcare:
+    clinics: []
+    hospitals_nearby: []
+    specialists: null
+  pharmacies: null
+  veterinary: null
+cost_of_living_monthly_usd:
+  year: 2026
+  rent_1br_downtown:
+    value: null
+    estimate: null
+  rent_3br_house:
+    value: null
+    estimate: null
+  property_purchase_per_sqm:
+    value: null
+    estimate: null
+  utilities_avg:
+    value: null
+    estimate: null
+  internet_monthly:
+    value: null
+    estimate: null
+  groceries_couple:
+    value: null
+    estimate: null
+  dining_out_meal:
+    value: null
+    estimate: null
+  comment: Volatile. Keep live listing links separately; distinguish local vs expat pricing after field checks.
+safety:
+  safety_rating:
+    rating_1_5: null
+    comment: Needs current police/crime and local resident confirmation.
+  notable_risks: []
+community_culture:
+  expat_community_size: large
+  korean_community: null
+  cultural_events: []
+  religious_facilities: []
+  social_atmosphere: beach resort/expat corridor
+nature_geography:
+  terrain: coastal
+  natural_hazards: []
+  nearby_attractions: []
+admin_law:
+  residency_friendliness: Panama Pensionado is national-level; local friendliness depends on access to lawyers,
+    banks, immigration offices.
+  property_ownership_notes: Foreigners generally may own titled property; verify titled vs ROP/possession rights
+    before purchase.
+  local_government_quality: null
+pros:
+- Close to Panama City
+- Strong services for expats
+- Good exit options
+cons:
+- Hot coastal climate
+- Expat bubble and resort pricing
+- Less deep Spanish immersion
+kay_joo_fit:
+  climate_for_omad_keto:
+    score: 2
+    reason: Food access and comfortable climate for OMAD/KETO routine.
+  intellectual_environment:
+    score: 3
+    reason: Quiet work conditions, cafes, libraries, and distraction level.
+  bitcoin_friendliness:
+    score: 3
+    reason: Likely access to BTC services, banks, and payment ecosystem.
+  libertarian_temperament_fit:
+    score: 3
+    reason: Low social friction, autonomy, and limited intrusive local culture.
+  spanish_immersion_quality:
+    score: 2
+    reason: Balance between Spanish immersion and expat escape hatch.
+  housing_renovation_feasibility:
+    score: 4
+    reason: Availability of contractors/materials for roof/soundproofing renovation.
+  exit_options:
+    score: 5
+    reason: Airport, hospital, and emergency mobility access.
+metadata:
+  last_updated: '2026-05-10'
+  sources:
+  - https://www.inec.gob.pa/archivos/P00453527620231009162255CUADRO%209.pdf
+  - https://www.geo-ref.net/pdf/panama.pdf
+  - https://simplemaps.com/data/pa-cities
+  - https://en.climate-data.org/north-america/panama-155/
+  - https://www.retireinpanamatours.com/post/a-detailed-look-at-the-climate-in-panama/
+  confidence_level: low
+  fact_check_needed:
+  - Exact town-level population boundary
+  - Address-level internet/fiber availability
+  - Water reliability by neighborhood
+  - Current rental and purchase comps
+  - Local crime/safety confirmation
+  - Healthcare access and specialist availability

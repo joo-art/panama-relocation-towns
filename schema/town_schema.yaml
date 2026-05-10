@@ -1,0 +1,24 @@
+required_top_level:
+- name
+- region
+- district
+- elevation_m
+- coordinates
+- distance_to
+- population
+- climate
+- infrastructure
+- cost_of_living_monthly_usd
+- safety
+- community_culture
+- nature_geography
+- admin_law
+- pros
+- cons
+- kay_joo_fit
+- metadata
+rules:
+  estimate_flag: 'Every volatile or inferred numeric value should include estimate:
+    true/false.'
+  missing_data: Use null, not invented values. Add unresolved items to metadata.fact_check_needed.
+  sources: metadata.sources must contain URLs/book names used for the record.
